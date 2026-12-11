@@ -1,0 +1,8 @@
+giorno;ora;codice;evento
+lunedì;06:00;T01;Test batteria automatico avviato
+lunedì;06:02;A21;Batteria da sostituire
+lunedì;06:02;I12;Autonomia stimata 6 min (prima 18 min)
+martedì;06:00;T01;Test batteria automatico avviato
+martedì;06:02;A21;Batteria da sostituire
+mercoledì;06:00;T01;Test batteria automatico avviato
+mercoledì;06:01;A21;Batteria da sostituire
