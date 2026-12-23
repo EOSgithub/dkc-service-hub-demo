@@ -1,0 +1,4 @@
+# Regole aggiunte sul firewall della sala server
+allow tcp  10.20.0.0/24 -> 10.20.5.14  port 80,443   # pagina web della scheda di rete UPS
+allow udp  10.20.5.14   -> 10.20.0.30  port 161      # SNMP get
+# trap SNMP verso il server di monitoraggio: ancora da aprire?
